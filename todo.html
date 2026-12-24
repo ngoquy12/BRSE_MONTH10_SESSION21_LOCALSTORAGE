@@ -8,34 +8,18 @@
   <body>
     <h3>Quản lý công việc</h3>
     <!-- Form thêm/sửa công việc -->
-    <form>
-      <input type="text" placeholder="Nhập công việc" />
+    <form id="form">
+      <input id="input" type="text" placeholder="Nhập công việc" />
       <button>Thêm</button>
     </form>
+
+    <p id="error" style="display: none">Tên công việc không được để trống</p>
 
     <br />
 
     <!-- Danh sách công việc -->
-    <div>
-      <div>
-        <input type="checkbox" />
-        <span>Quét nhà</span>
-        <button>Sửa</button>
-        <button>Xóa</button>
-      </div>
-      <div>
-        <input type="checkbox" />
-        <span>Quét nhà</span>
-        <button>Sửa</button>
-        <button>Xóa</button>
-      </div>
-      <div>
-        <input type="checkbox" />
-        <span>Quét nhà</span>
-        <button>Sửa</button>
-        <button>Xóa</button>
-      </div>
-    </div>
+    <div id="list-job"></div>
+
     <script src="./todo.js"></script>
   </body>
 </html>
